@@ -21,7 +21,43 @@ paths:
       responses:
         '200':
           description: User Found
-          content: {}
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  jhgfh:
+                    $ref: ../models/mofelll.yaml
+                    x-stoplight:
+                      id: n9kv6j6uowwlb
+                  kjhghjk:
+                    $ref: 'stoplight://resources/overrides/N1ihrYGdugs'
+                    x-stoplight:
+                      id: i0pqb4dw5gzdi
+                  jhjgfh:
+                    x-stoplight:
+                      id: 6it9b2dwf22ns
+                    allOf:
+                      - x-stoplight:
+                          id: c5sgs6wtmkd4o
+                        properties:
+                          jkhgfh:
+                            type: string
+                            x-stoplight:
+                              id: yprve9jed4kr0
+                          kljkhj:
+                            x-stoplight:
+                              id: l6fhbi9l4uice
+                            oneOf:
+                              - x-stoplight:
+                                  id: 8pq55i2pxb7tj
+                                properties:
+                                  lhkgjhkj:
+                                    type: string
+                                    x-stoplight:
+                                      id: kv03y7phijk7a
+                            type: object
+                    type: object
         '404':
           description: User Not Found
       operationId: get-users-userId
