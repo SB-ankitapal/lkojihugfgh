@@ -25,6 +25,8 @@ paths:
             application/json:
               schema:
                 type: object
+                required:
+                  - jhjgfh
                 properties:
                   jhgfh:
                     $ref: ../models/mofelll.yaml
@@ -51,12 +53,16 @@ paths:
                             oneOf:
                               - x-stoplight:
                                   id: 8pq55i2pxb7tj
+                                required:
+                                  - lhkgjhkj
                                 properties:
                                   lhkgjhkj:
                                     type: string
                                     x-stoplight:
                                       id: kv03y7phijk7a
+                                    description: nbhvgc
                             type: object
+                    description: jhgcf
                     type: object
         '404':
           description: User Not Found
